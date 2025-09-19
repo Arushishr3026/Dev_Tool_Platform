@@ -1,0 +1,34 @@
+.search_wrapper {
+    background-color: rgb(226 226 226 / 45%);
+    border-radius: 15px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+}   
+
+.search_container {
+    background-color: #fff;
+    height: 40px;
+    align-items: center;
+    width: 600px;
+    display: flex;
+    gap: 10px;
+    margin-left: 20px;
+    border-radius: 10px;
+}
+
+.search_icon {
+    font-size: 40px;
+    margin-left: 5px;
+    color: rgb(0, 100, 75);
+}
+
+.search_text {
+    border: none !important;
+}
+
+.search_text:focus {
+  outline: none;       
+  box-shadow: none;   
+  border: none;
+}
